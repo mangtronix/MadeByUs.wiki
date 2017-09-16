@@ -1,1 +1,87 @@
-Welcome to the MadeByUs wiki!
+Using the BigBox 3D printers
+============================
+
+To access OctoPrint via a web browser *(IPs change sometimes!)*:
+ 
+  * BlueBox:
+  
+      - http://bluebox.local
+      
+      - http://172.16.1.2/ (*madebyus* WLAN)
+
+      - http://192.168.0.124 (*Spektrum* WLAN)
+      
+  * WhiteCube:
+  
+      - http://whitecube.local
+
+      - http://172.16.1.1/
+      
+      - http://192.168.0.149
+
+*Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
+
+To remove PLA filament using OctoPrint:
+ 
+ 1. Control / X/Y / Home 
+  
+ 2. Temperature / Hotend / Target: Set PLA (180° C)
+ 
+ 3. Wait until temperature is reached.
+ 
+ 4. Control / Retract (ca. 100 mm)
+
+ 5. Pull back tube, and remove filament once it comes out.
+
+ 6. Temperature / Hotend / Target: Set Off
+
+ 7. Roll filament onto spool.
+ 
+ 8. Unscrew spool clamp, move it up and remove spool.
+ 
+ 9. Secure the end of the filament into the spool holes so that it doesn’t get
+    entangled.
+
+To load PLA filament using OctoPrint:
+
+ 1. Cut off the end of the filament which is not pristine (chatter marks, etc.). Ideally cut at an angle.
+
+ 2. Control / X/Y / Home 
+
+ 3. To load filament:
+
+    https://wiki.e3d-online.com/wiki/Your_First_Print#Loading_Filament
+    
+ 4. Temperature / Hotend / Target: Set PLA (180° C)
+ 
+ 5. Wait until temperature is reached.
+ 
+ 6. Control / Extrude (repeat until clean new filament comes out)
+
+ 7. Temperature / Hotend / Target: Set Off
+
+Reading:
+
+  * https://github.com/mangtronix/MadeByUs/tree/master/BigBox
+
+  * https://docs.google.com/document/d/1zDQ0BwoV9A8AzTyE2yumsrB1PJIRz9EwKj8-3MgqlnA
+
+  * What needs to be installed to access .local domains on Windows:
+  
+    https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
+    
+Technical details:
+
+  * *madebyus* wifi router: http://172.16.0.1/
+
+  * Credentials for Raspberry Pis running OctoPrint: pi / madebyus
+
+  * Find hosts in Spektrum network: `nmap -sP 192.168.0.1/24`
+  
+  * Stopping print not possible at the moment without OctoPrint, unless pressing the reset button.
+    
+  * Reset button: press it to reset printer
+
+    To restart print (not all steps may be necessary): Cancel print, reload OctoPrint, connect to printer from OctoPrint, start print
+  
+  * M105 G-code: Get Extruder Temperature
