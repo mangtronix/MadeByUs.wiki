@@ -23,6 +23,20 @@ The recommended way of interfacing with the printers is by using their web inter
 
 About printing:
 
+  * Slicing with OctoPrint:
+
+     1. Upload STL into OctoPrint. (may need scrolling down)
+
+     2. Go to the Slicer tab and slice it. (may need scrolling up)
+
+     3. Refresh the file list.
+
+     4. Load the GCODE file from the file list.
+
+     5. Check the layers in the GCODE preview in OctoPrint.
+
+     6. Print.
+
   * Optionally apply some glue with the glue stick, so that the first layer sticks better.
 
   * *Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
@@ -90,8 +104,6 @@ Technical details:
 
   * In the past there was a working bridge into the Spektrum WLAN.
 
-  * Reset button: press it to reset printer
+  * Hidden little hardware reset button on printer: press it to reset printer in case of some emergency
 
-    To restart print (not all steps may be necessary): Cancel print, reload OctoPrint, connect to printer from OctoPrint, start print
-  
   * M105 G-code: Get Extruder Temperature
