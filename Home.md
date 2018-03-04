@@ -1,25 +1,31 @@
 Using the BigBox 3D printers
 ============================
 
-To access OctoPrint via a web browser *(IPs change sometimes!)*:
+The recommended way of interfacing with the printers is by using their web interface, OctoPrint:
+
+ 1. Connect to madebyus WLAN (`60088307`).
+
+ 2. Connect to printer:  *(IPs change sometimes!)*
  
-  * BlueBox:
+      * BlueBox:
   
-      - http://bluebox.local
+          - http://bluebox.local
       
-      - http://172.16.1.2/ (*madebyus* WLAN)
-
-      - http://192.168.0.124 (*Spektrum* WLAN)
+          - http://172.16.1.2/ (*madebyus* WLAN)
       
-  * WhiteCube:
+      * WhiteCube:
   
-      - http://whitecube.local
+          - http://whitecube.local
 
-      - http://172.16.1.1/
-      
-      - http://192.168.0.149
+          - http://172.16.1.1/
 
-*Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
+About printing:
+
+  * Optionally apply some glue with the glue stick, so that the first layer sticks better.
+
+  * *Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
+
+  * As of February 2018, BlueBox squishes the first layer slightly, in comparison to WhiteCube. Both printers, work fine, though.
 
 To remove PLA filament using OctoPrint:
  
