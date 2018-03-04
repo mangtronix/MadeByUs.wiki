@@ -1,7 +1,7 @@
 Using the BigBox 3D printers
 ============================
 
-The recommended way of interfacing with the printers is by using their web interface, OctoPrint:
+The recommended way of interfacing with the printers is by using their web interface, [OctoPrint](https://octoprint.org/):
 
  1. Connect to madebyus WLAN (`60088307`).
 
