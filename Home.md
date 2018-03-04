@@ -25,7 +25,7 @@ About printing:
 
   * *Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
 
-  * As of February 2018, BlueBox squishes the first layer slightly, in comparison to WhiteCube. Both printers, work fine, though.
+  * As of February 2018, BlueBox squishes the first layer slightly, in comparison to WhiteCube. Both printers work fine, though.
 
 To remove PLA filament using OctoPrint:
  
