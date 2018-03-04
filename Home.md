@@ -5,19 +5,21 @@ The recommended way of interfacing with the printers is by using their web inter
 
  1. Connect to madebyus WLAN (`60088307`).
 
- 2. Connect to printer:  *(IPs change sometimes!)*
+ 2. Connect to printer: *(IPs change sometimes!)*
  
       * BlueBox:
   
           - http://bluebox.local
       
-          - http://172.16.1.2/ (*madebyus* WLAN)
+          - http://172.16.1.2/
       
       * WhiteCube:
   
           - http://whitecube.local
 
           - http://172.16.1.1/
+
+ 3. Wait. OctoPrint takes a while to load.
 
 About printing:
 
@@ -85,7 +87,9 @@ Technical details:
   * Find hosts in Spektrum network: `nmap -sP 192.168.0.1/24`
   
   * Stopping print not possible at the moment without OctoPrint, unless pressing the reset button.
-    
+
+  * In the past there was a working bridge into the Spektrum WLAN.
+
   * Reset button: press it to reset printer
 
     To restart print (not all steps may be necessary): Cancel print, reload OctoPrint, connect to printer from OctoPrint, start print
