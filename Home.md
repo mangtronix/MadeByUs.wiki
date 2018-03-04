@@ -35,8 +35,6 @@ About printing:
 
      5. Check the layers in the GCODE preview in OctoPrint.
 
-     6. Print.
-
   * Optionally apply some glue with the glue stick, so that the first layer sticks better.
 
   * *Don’t play randomly with the dials while printing! They change feed rate (should normally be at 100%)!*
